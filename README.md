@@ -31,7 +31,7 @@ pausiert die Quelle von selbst. Details: [AGENTS.md](AGENTS.md#1-rechtliche-leit
    > 10 Minuten nicht. Geheimnisse (dein ntfy-Topic) liegen trotzdem sicher in den Secrets.
 2. Im Mac-Terminal im Projektordner:
    ```bash
-   cd ~/Projekte/tcg-stock-monitor
+   cd ~/Projekte/Infrastruktur/tcg-stock-monitor
    git init -b main
    git add .
    git commit -m "TCG-Monitor: erste Version"
